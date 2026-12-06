@@ -74,7 +74,7 @@ mkdir -p "$CCACHE_DIR"
 # 版本可固定，例如：KSU_VERSION=v4.1.0 ./build_kernel.sh lmi ksu miui
 # 留空则跟随上游 main 的最新提交
 KSU_SETUP_URL="${KSU_SETUP_URL:-https://raw.githubusercontent.com/ReSukiSU/ReSukiSU/main/kernel/setup.sh}"
-KSU_VERSION="${KSU_VERSION:-main}"
+KSU_VERSION="${KSU_VERSION:-v4.2.0-rc3}"
 
 if [ "$ENABLE_KSU" -eq 1 ]; then
     echo "==========================================="
